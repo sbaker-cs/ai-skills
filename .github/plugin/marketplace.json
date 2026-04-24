@@ -1,0 +1,20 @@
+{
+  "name": "sbaker",
+  "owner": {
+    "name": "sbaker-cs"
+  },
+  "metadata": {
+    "description": "Personal selection of agent skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "juliusbrussee/caveman"
+      },
+      "description": "Ultra-compressed caveman communication mode"
+    }
+  ]
+}
